@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculators</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-head"><a class="home-btn" href="index.html">Home</a></div>
+      <h1 class="title">Calculators</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="section alt">
+      <div class="container">
+        <div class="grid">
+          <div class="panel card span-6" aria-labelledby="actHead">
+            <header>
+              <h3 id="actHead">Weekly Activity Check</h3>
+              <button class="btn" onclick="calcActivity()">Check</button>
+            </header>
+            <div class="body">
+              <div class="calc">
+                <label>Moderate minutes this week
+                  <input id="modMin" type="number" min="0" step="1" placeholder="e.g., 120" />
+                </label>
+                <label>Vigorous minutes this week
+                  <input id="vigMin" type="number" min="0" step="1" placeholder="e.g., 40" />
+                </label>
+                <p id="actResult" class="muted">Enter your minutes and hit Check.</p>
+              </div>
+              <p class="muted">Rule of thumb: 1 minute vigorous ≈ 2 minutes moderate.</p>
+            </div>
+          </div>
+
+          <div class="panel card span-6" aria-labelledby="protHead">
+            <header>
+              <h3 id="protHead">Daily Protein Estimator</h3>
+              <button class="btn secondary" onclick="calcProtein()">Estimate</button>
+            </header>
+            <div class="body">
+              <div class="calc">
+                <label>Body weight (kg)
+                  <input id="bw" type="number" min="20" max="300" step="0.1" placeholder="e.g., 75" />
+                </label>
+                <label>Activity level
+                  <select id="actLevel">
+                    <option value="1.2">Light (walks / 1–2 sessions/week)</option>
+                    <option value="1.6">Moderate (3–4 sessions/week)</option>
+                    <option value="2.0">High (5+ sessions/week or strength focus)</option>
+                  </select>
+                </label>
+                <p id="protResult" class="muted">Pick your weight and level.</p>
+              </div>
+              <p class="muted">Typical useful range: 1.2–2.0 g/kg/day for active adults; ~0.25 g/kg per meal.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><p><a href="index.html">← Back to Home</a></p></div></footer>
+  <script src="app.js"></script>
+</body>
+</html>
